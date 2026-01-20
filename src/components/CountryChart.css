@@ -1,0 +1,87 @@
+.country-chart {
+  width: 100%;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.chart-controls button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: white;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.chart-controls button:hover {
+  background: #f8fafc;
+}
+
+.chart-controls button.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* Custom Tooltip */
+.custom-tooltip {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+}
+
+.tooltip-country {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #1e293b;
+  margin-bottom: 0.25rem;
+}
+
+.tooltip-clients {
+  color: #64748b;
+  margin-bottom: 0.5rem;
+}
+
+.tooltip-clients strong {
+  color: #2563eb;
+  font-size: 1.1rem;
+}
+
+.custom-tooltip hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 0.5rem 0;
+}
+
+.tooltip-spend,
+.tooltip-rating {
+  font-size: 0.9rem;
+  color: #475569;
+  margin: 0.25rem 0;
+}
+
+.tooltip-spend strong,
+.tooltip-rating strong {
+  color: #1e293b;
+}
+
+.tooltip-detection {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 0.5rem;
+}
+
+.rating-count {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  font-weight: normal;
+}

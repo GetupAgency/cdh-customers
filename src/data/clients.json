@@ -1,0 +1,5461 @@
+{
+  "generatedAt": "2026-01-20T09:10:31.006Z",
+  "totalClients": 109321,
+  "summary": {
+    "totalCountries": 95,
+    "avgSpendPerCover": 116.13,
+    "avgRating": 4.48,
+    "clientsWithRating": 5426,
+    "countryDetection": {
+      "fromField": 351,
+      "fromPhone": 101099,
+      "unknown": 7871
+    }
+  },
+  "countryData": [
+    {
+      "country": "France",
+      "clientCount": 47531,
+      "avgSpendPerCover": 107.86,
+      "avgRating": 4.43,
+      "clientsWithRating": 2267,
+      "ratingPercentage": 4.77,
+      "totalVisits": 19900,
+      "vipCount": 1664,
+      "vipPercentage": 3.5,
+      "detectedFromPhone": 47232,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 46858,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 17892,
+          "percentage": 38
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 7447,
+          "percentage": 16
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3289,
+          "percentage": 7
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 1982,
+          "percentage": 4
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 1982,
+          "percentage": 4
+        },
+        {
+          "tag": "VIP client type:VIP BRONZE",
+          "count": 1023,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 770,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 486,
+          "percentage": 1
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 422,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "États-Unis / Canada",
+      "clientCount": 19775,
+      "avgSpendPerCover": 139.61,
+      "avgRating": 4.6,
+      "clientsWithRating": 1078,
+      "ratingPercentage": 5.45,
+      "totalVisits": 13264,
+      "vipCount": 48,
+      "vipPercentage": 0.24,
+      "detectedFromPhone": 19775,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 19105,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 12972,
+          "percentage": 66
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 6816,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 4177,
+          "percentage": 21
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 1555,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 1553,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 519,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 452,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 391,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 339,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Non renseigné",
+      "clientCount": 7871,
+      "avgSpendPerCover": 78.53,
+      "avgRating": 4.55,
+      "clientsWithRating": 137,
+      "ratingPercentage": 1.74,
+      "totalVisits": 6434,
+      "vipCount": 56,
+      "vipPercentage": 0.71,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 7815,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 6363,
+          "percentage": 81
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 4012,
+          "percentage": 51
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 410,
+          "percentage": 5
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 410,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 167,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 141,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 112,
+          "percentage": 1
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 50,
+          "percentage": 1
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 32,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "country": "Royaume-Uni",
+      "clientCount": 5228,
+      "avgSpendPerCover": 119.25,
+      "avgRating": 4.57,
+      "clientsWithRating": 249,
+      "ratingPercentage": 4.76,
+      "totalVisits": 3162,
+      "vipCount": 30,
+      "vipPercentage": 0.57,
+      "detectedFromPhone": 5228,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 5104,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 3100,
+          "percentage": 59
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1529,
+          "percentage": 29
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 833,
+          "percentage": 16
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 320,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 320,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 150,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 138,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 128,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 68,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Brésil",
+      "clientCount": 4242,
+      "avgSpendPerCover": 116.5,
+      "avgRating": 4.53,
+      "clientsWithRating": 159,
+      "ratingPercentage": 3.75,
+      "totalVisits": 2490,
+      "vipCount": 11,
+      "vipPercentage": 0.26,
+      "detectedFromPhone": 4242,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 4187,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 2432,
+          "percentage": 57
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1085,
+          "percentage": 26
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 431,
+          "percentage": 10
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 352,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 352,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 198,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 167,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 129,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 48,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Italie",
+      "clientCount": 2357,
+      "avgSpendPerCover": 107.25,
+      "avgRating": 4.48,
+      "clientsWithRating": 180,
+      "ratingPercentage": 7.64,
+      "totalVisits": 1541,
+      "vipCount": 6,
+      "vipPercentage": 0.25,
+      "detectedFromPhone": 2357,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 2299,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1499,
+          "percentage": 64
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 695,
+          "percentage": 29
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 403,
+          "percentage": 17
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 205,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 205,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 87,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 76,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 45,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 28,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Allemagne",
+      "clientCount": 1691,
+      "avgSpendPerCover": 115.05,
+      "avgRating": 4.64,
+      "clientsWithRating": 128,
+      "ratingPercentage": 7.57,
+      "totalVisits": 1085,
+      "vipCount": 9,
+      "vipPercentage": 0.53,
+      "detectedFromPhone": 1691,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1609,
+          "percentage": 95
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1046,
+          "percentage": 62
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 521,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 362,
+          "percentage": 21
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 151,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 151,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 59,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 53,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 40,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 26,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Espagne",
+      "clientCount": 1636,
+      "avgSpendPerCover": 111.85,
+      "avgRating": 4.4,
+      "clientsWithRating": 121,
+      "ratingPercentage": 7.4,
+      "totalVisits": 919,
+      "vipCount": 11,
+      "vipPercentage": 0.67,
+      "detectedFromPhone": 1636,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1599,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 893,
+          "percentage": 55
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 449,
+          "percentage": 27
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 392,
+          "percentage": 24
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 92,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 92,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 62,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 56,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 28,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 23,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Mexique",
+      "clientCount": 1540,
+      "avgSpendPerCover": 141.75,
+      "avgRating": 4.55,
+      "clientsWithRating": 75,
+      "ratingPercentage": 4.87,
+      "totalVisits": 1041,
+      "vipCount": 2,
+      "vipPercentage": 0.13,
+      "detectedFromPhone": 1540,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1493,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1018,
+          "percentage": 66
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 467,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 264,
+          "percentage": 17
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 136,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 136,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 53,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 40,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 39,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 24,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Australie",
+      "clientCount": 1215,
+      "avgSpendPerCover": 147.51,
+      "avgRating": 4.45,
+      "clientsWithRating": 78,
+      "ratingPercentage": 6.42,
+      "totalVisits": 827,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 1215,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1173,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 809,
+          "percentage": 67
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 437,
+          "percentage": 36
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 153,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 81,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 81,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 46,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 32,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Gluten-free",
+          "count": 24,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 21,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Suisse",
+      "clientCount": 1142,
+      "avgSpendPerCover": 110.31,
+      "avgRating": 4.36,
+      "clientsWithRating": 110,
+      "ratingPercentage": 9.63,
+      "totalVisits": 751,
+      "vipCount": 7,
+      "vipPercentage": 0.61,
+      "detectedFromPhone": 1142,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1085,
+          "percentage": 95
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 725,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 329,
+          "percentage": 29
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 171,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 114,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 114,
+          "percentage": 10
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 37,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 33,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 25,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 15,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Arabie saoudite",
+      "clientCount": 996,
+      "avgSpendPerCover": 106.6,
+      "avgRating": 3.96,
+      "clientsWithRating": 26,
+      "ratingPercentage": 2.61,
+      "totalVisits": 529,
+      "vipCount": 1,
+      "vipPercentage": 0.1,
+      "detectedFromPhone": 996,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 978,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 521,
+          "percentage": 52
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 421,
+          "percentage": 42
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 307,
+          "percentage": 31
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 74,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 74,
+          "percentage": 7
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 34,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 34,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 28,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 23,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Turquie",
+      "clientCount": 823,
+      "avgSpendPerCover": 117.14,
+      "avgRating": 4.36,
+      "clientsWithRating": 58,
+      "ratingPercentage": 7.05,
+      "totalVisits": 529,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 823,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 813,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 515,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 278,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 156,
+          "percentage": 19
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 62,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 62,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 34,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 26,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 23,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 16,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Pays-Bas",
+      "clientCount": 816,
+      "avgSpendPerCover": 116.58,
+      "avgRating": 4.37,
+      "clientsWithRating": 57,
+      "ratingPercentage": 6.99,
+      "totalVisits": 534,
+      "vipCount": 3,
+      "vipPercentage": 0.37,
+      "detectedFromPhone": 816,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 782,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 517,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 262,
+          "percentage": 32
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 125,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 65,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 65,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 29,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 21,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 17,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 14,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Japon",
+      "clientCount": 790,
+      "avgSpendPerCover": 115.85,
+      "avgRating": 4.6,
+      "clientsWithRating": 35,
+      "ratingPercentage": 4.43,
+      "totalVisits": 533,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 790,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 781,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 525,
+          "percentage": 66
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 266,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 113,
+          "percentage": 14
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 44,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 44,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 26,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 23,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 21,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 11,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Belgique",
+      "clientCount": 757,
+      "avgSpendPerCover": 111.9,
+      "avgRating": 4.44,
+      "clientsWithRating": 60,
+      "ratingPercentage": 7.93,
+      "totalVisits": 446,
+      "vipCount": 9,
+      "vipPercentage": 1.19,
+      "detectedFromPhone": 757,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 736,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 427,
+          "percentage": 56
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 225,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 102,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 53,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 53,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 31,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 17,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 9,
+          "percentage": 1
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 9,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Russie",
+      "clientCount": 700,
+      "avgSpendPerCover": 124.25,
+      "avgRating": 4.84,
+      "clientsWithRating": 19,
+      "ratingPercentage": 2.71,
+      "totalVisits": 455,
+      "vipCount": 1,
+      "vipPercentage": 0.14,
+      "detectedFromPhone": 700,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 693,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 444,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 273,
+          "percentage": 39
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 115,
+          "percentage": 16
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 43,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 43,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 14,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 12,
+          "percentage": 2
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 11,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 9,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Émirats arabes unis",
+      "clientCount": 664,
+      "avgSpendPerCover": 123.46,
+      "avgRating": 4.34,
+      "clientsWithRating": 32,
+      "ratingPercentage": 4.82,
+      "totalVisits": 427,
+      "vipCount": 3,
+      "vipPercentage": 0.45,
+      "detectedFromPhone": 664,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 652,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 418,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 237,
+          "percentage": 36
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 202,
+          "percentage": 30
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 52,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 51,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 15,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 13,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 11,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 11,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Corée du Sud",
+      "clientCount": 584,
+      "avgSpendPerCover": 119.86,
+      "avgRating": 4.36,
+      "clientsWithRating": 11,
+      "ratingPercentage": 1.88,
+      "totalVisits": 335,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 584,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 580,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 334,
+          "percentage": 57
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 201,
+          "percentage": 34
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 176,
+          "percentage": 30
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 54,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 54,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 30,
+          "percentage": 5
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 15,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 13,
+          "percentage": 2
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 11,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Portugal",
+      "clientCount": 466,
+      "avgSpendPerCover": 112.88,
+      "avgRating": 4.58,
+      "clientsWithRating": 31,
+      "ratingPercentage": 6.65,
+      "totalVisits": 277,
+      "vipCount": 1,
+      "vipPercentage": 0.21,
+      "detectedFromPhone": 466,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 455,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 268,
+          "percentage": 58
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 143,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 77,
+          "percentage": 17
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 25,
+          "percentage": 5
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 21,
+          "percentage": 5
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 21,
+          "percentage": 5
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 14,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 7,
+          "percentage": 2
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 6,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Inde",
+      "clientCount": 394,
+      "avgSpendPerCover": 94.9,
+      "avgRating": 3.83,
+      "clientsWithRating": 6,
+      "ratingPercentage": 1.52,
+      "totalVisits": 187,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 394,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 387,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 181,
+          "percentage": 46
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 102,
+          "percentage": 26
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 89,
+          "percentage": 23
+        },
+        {
+          "tag": "Dietary restrictions:Vegetarian",
+          "count": 28,
+          "percentage": 7
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 23,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 23,
+          "percentage": 6
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 17,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 9,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Red meat",
+          "count": 7,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Ukraine",
+      "clientCount": 388,
+      "avgSpendPerCover": 123,
+      "avgRating": 3.67,
+      "clientsWithRating": 9,
+      "ratingPercentage": 2.32,
+      "totalVisits": 270,
+      "vipCount": 1,
+      "vipPercentage": 0.26,
+      "detectedFromPhone": 388,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 379,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 267,
+          "percentage": 69
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 179,
+          "percentage": 46
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 111,
+          "percentage": 29
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 23,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 23,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 14,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 13,
+          "percentage": 3
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 4,
+          "percentage": 1
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 4,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Irlande",
+      "clientCount": 378,
+      "avgSpendPerCover": 109.06,
+      "avgRating": 4.44,
+      "clientsWithRating": 18,
+      "ratingPercentage": 4.76,
+      "totalVisits": 229,
+      "vipCount": 2,
+      "vipPercentage": 0.53,
+      "detectedFromPhone": 378,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 368,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 226,
+          "percentage": 60
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 94,
+          "percentage": 25
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 57,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 26,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 26,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 16,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 9,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 7,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Vegetarian",
+          "count": 4,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Suède",
+      "clientCount": 359,
+      "avgSpendPerCover": 114.73,
+      "avgRating": 3.95,
+      "clientsWithRating": 20,
+      "ratingPercentage": 5.57,
+      "totalVisits": 211,
+      "vipCount": 2,
+      "vipPercentage": 0.56,
+      "detectedFromPhone": 359,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 348,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 207,
+          "percentage": 58
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 102,
+          "percentage": 28
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 35,
+          "percentage": 10
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 32,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 32,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 11,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 10,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 8,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 5,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Argentine",
+      "clientCount": 355,
+      "avgSpendPerCover": 129.86,
+      "avgRating": 4.56,
+      "clientsWithRating": 16,
+      "ratingPercentage": 4.51,
+      "totalVisits": 207,
+      "vipCount": 1,
+      "vipPercentage": 0.28,
+      "detectedFromPhone": 355,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 347,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 202,
+          "percentage": 57
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 119,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 46,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 17,
+          "percentage": 5
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 17,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 14,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Gluten-free",
+          "count": 5,
+          "percentage": 1
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 5,
+          "percentage": 1
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 5,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Hong Kong",
+      "clientCount": 332,
+      "avgSpendPerCover": 133.42,
+      "avgRating": 4.63,
+      "clientsWithRating": 16,
+      "ratingPercentage": 4.82,
+      "totalVisits": 205,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 332,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 323,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 201,
+          "percentage": 61
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 98,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 63,
+          "percentage": 19
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 25,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 25,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 7,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 6,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 5,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 4,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Grèce",
+      "clientCount": 326,
+      "avgSpendPerCover": 115.64,
+      "avgRating": 4.61,
+      "clientsWithRating": 37,
+      "ratingPercentage": 11.35,
+      "totalVisits": 219,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 326,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 316,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 211,
+          "percentage": 65
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 107,
+          "percentage": 33
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 79,
+          "percentage": 24
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 32,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 32,
+          "percentage": 10
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 13,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 11,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 9,
+          "percentage": 3
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 5,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Singapour",
+      "clientCount": 315,
+      "avgSpendPerCover": 121.8,
+      "avgRating": 4.23,
+      "clientsWithRating": 13,
+      "ratingPercentage": 4.13,
+      "totalVisits": 196,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 315,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 303,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 193,
+          "percentage": 61
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 99,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 96,
+          "percentage": 30
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 31,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 31,
+          "percentage": 10
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 8,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 5,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 5,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 5,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Colombie",
+      "clientCount": 310,
+      "avgSpendPerCover": 129.91,
+      "avgRating": 4.59,
+      "clientsWithRating": 22,
+      "ratingPercentage": 7.1,
+      "totalVisits": 197,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 310,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 303,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 195,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 100,
+          "percentage": 32
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 39,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 24,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 24,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 14,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 13,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 8,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Seafood",
+          "count": 6,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Norvège",
+      "clientCount": 304,
+      "avgSpendPerCover": 125.37,
+      "avgRating": 4.32,
+      "clientsWithRating": 25,
+      "ratingPercentage": 8.22,
+      "totalVisits": 219,
+      "vipCount": 1,
+      "vipPercentage": 0.33,
+      "detectedFromPhone": 304,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 292,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 205,
+          "percentage": 67
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 120,
+          "percentage": 39
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 39,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 32,
+          "percentage": 11
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 32,
+          "percentage": 11
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 12,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 11,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 10,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 4,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Thaïlande",
+      "clientCount": 287,
+      "avgSpendPerCover": 135.24,
+      "avgRating": 4.54,
+      "clientsWithRating": 13,
+      "ratingPercentage": 4.53,
+      "totalVisits": 182,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 287,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 286,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 180,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 100,
+          "percentage": 35
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 89,
+          "percentage": 31
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 25,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 25,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 14,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 6,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 6,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 5,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Pologne",
+      "clientCount": 285,
+      "avgSpendPerCover": 132.81,
+      "avgRating": 4.4,
+      "clientsWithRating": 15,
+      "ratingPercentage": 5.26,
+      "totalVisits": 199,
+      "vipCount": 1,
+      "vipPercentage": 0.35,
+      "detectedFromPhone": 285,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 274,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 191,
+          "percentage": 67
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 126,
+          "percentage": 44
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 83,
+          "percentage": 29
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 18,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 18,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 11,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 11,
+          "percentage": 4
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 4,
+          "percentage": 1
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 3,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Roumanie",
+      "clientCount": 261,
+      "avgSpendPerCover": 112.26,
+      "avgRating": 4.45,
+      "clientsWithRating": 29,
+      "ratingPercentage": 11.11,
+      "totalVisits": 156,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 261,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 251,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 151,
+          "percentage": 58
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 81,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 42,
+          "percentage": 16
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 15,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 15,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 9,
+          "percentage": 3
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 6,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 5,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 4,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Israël",
+      "clientCount": 255,
+      "avgSpendPerCover": 117.14,
+      "avgRating": 3.6,
+      "clientsWithRating": 15,
+      "ratingPercentage": 5.88,
+      "totalVisits": 136,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 255,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 246,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 135,
+          "percentage": 53
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 79,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 51,
+          "percentage": 20
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 17,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 17,
+          "percentage": 7
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 13,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 8,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Seafood",
+          "count": 8,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Shrimp",
+          "count": 7,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Danemark",
+      "clientCount": 254,
+      "avgSpendPerCover": 132.33,
+      "avgRating": 4.6,
+      "clientsWithRating": 20,
+      "ratingPercentage": 7.87,
+      "totalVisits": 164,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 254,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 242,
+          "percentage": 95
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 159,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 67,
+          "percentage": 26
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 31,
+          "percentage": 12
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 30,
+          "percentage": 12
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 30,
+          "percentage": 12
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 13,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 9,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 8,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 5,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Autriche",
+      "clientCount": 233,
+      "avgSpendPerCover": 118.29,
+      "avgRating": 4.65,
+      "clientsWithRating": 23,
+      "ratingPercentage": 9.87,
+      "totalVisits": 162,
+      "vipCount": 2,
+      "vipPercentage": 0.86,
+      "detectedFromPhone": 232,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 223,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 159,
+          "percentage": 68
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 78,
+          "percentage": 33
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 35,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 23,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 23,
+          "percentage": 10
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 7,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 7,
+          "percentage": 3
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 6,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 3,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Koweït",
+      "clientCount": 216,
+      "avgSpendPerCover": 94.2,
+      "avgRating": 3.82,
+      "clientsWithRating": 11,
+      "ratingPercentage": 5.09,
+      "totalVisits": 113,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 216,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 214,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 105,
+          "percentage": 49
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 61,
+          "percentage": 28
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 47,
+          "percentage": 22
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 10,
+          "percentage": 5
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 10,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 8,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 6,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Chine",
+      "clientCount": 213,
+      "avgSpendPerCover": 129.3,
+      "avgRating": 4,
+      "clientsWithRating": 3,
+      "ratingPercentage": 1.41,
+      "totalVisits": 144,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 213,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 209,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 141,
+          "percentage": 66
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 65,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 50,
+          "percentage": 23
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 13,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 13,
+          "percentage": 6
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 7,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 5,
+          "percentage": 2
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 3,
+          "percentage": 1
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 3,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Qatar",
+      "clientCount": 193,
+      "avgSpendPerCover": 96.33,
+      "avgRating": 4.23,
+      "clientsWithRating": 13,
+      "ratingPercentage": 6.74,
+      "totalVisits": 117,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 193,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 190,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 115,
+          "percentage": 60
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 51,
+          "percentage": 26
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 46,
+          "percentage": 24
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 14,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 14,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 3,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Indonésie",
+      "clientCount": 180,
+      "avgSpendPerCover": 123.02,
+      "avgRating": 5,
+      "clientsWithRating": 4,
+      "ratingPercentage": 2.22,
+      "totalVisits": 109,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 180,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 178,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 106,
+          "percentage": 59
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 59,
+          "percentage": 33
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 58,
+          "percentage": 32
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 21,
+          "percentage": 12
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 21,
+          "percentage": 12
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 5,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 4,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Taïwan",
+      "clientCount": 165,
+      "avgSpendPerCover": 125.14,
+      "avgRating": 4.86,
+      "clientsWithRating": 7,
+      "ratingPercentage": 4.24,
+      "totalVisits": 110,
+      "vipCount": 1,
+      "vipPercentage": 0.61,
+      "detectedFromPhone": 165,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 161,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 107,
+          "percentage": 65
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 66,
+          "percentage": 40
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 48,
+          "percentage": 29
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 18,
+          "percentage": 11
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 18,
+          "percentage": 11
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 9,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 5,
+          "percentage": 3
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 2,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Philippines",
+      "clientCount": 164,
+      "avgSpendPerCover": 136.54,
+      "avgRating": 4.78,
+      "clientsWithRating": 9,
+      "ratingPercentage": 5.49,
+      "totalVisits": 92,
+      "vipCount": 2,
+      "vipPercentage": 1.22,
+      "detectedFromPhone": 164,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 159,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 89,
+          "percentage": 54
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 35,
+          "percentage": 21
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 29,
+          "percentage": 18
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 22,
+          "percentage": 13
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 22,
+          "percentage": 13
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 4,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 2,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Luxembourg",
+      "clientCount": 156,
+      "avgSpendPerCover": 104.18,
+      "avgRating": 4.54,
+      "clientsWithRating": 12,
+      "ratingPercentage": 7.69,
+      "totalVisits": 85,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 156,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 151,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 80,
+          "percentage": 51
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 35,
+          "percentage": 22
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 14,
+          "percentage": 9
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 7,
+          "percentage": 4
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 7,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 4,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Re-engagement:Welcome Back Completed",
+          "count": 2,
+          "percentage": 1
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Pérou",
+      "clientCount": 156,
+      "avgSpendPerCover": 117.79,
+      "avgRating": 4.6,
+      "clientsWithRating": 10,
+      "ratingPercentage": 6.41,
+      "totalVisits": 100,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 156,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 154,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 98,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 43,
+          "percentage": 28
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 14,
+          "percentage": 9
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 11,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 11,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 6,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 6,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Lactose Intolerant",
+          "count": 4,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Allergy",
+          "count": 3,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Liban",
+      "clientCount": 126,
+      "avgSpendPerCover": 103.22,
+      "avgRating": 3.79,
+      "clientsWithRating": 14,
+      "ratingPercentage": 11.11,
+      "totalVisits": 67,
+      "vipCount": 1,
+      "vipPercentage": 0.79,
+      "detectedFromPhone": 126,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 123,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 65,
+          "percentage": 52
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 31,
+          "percentage": 25
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 21,
+          "percentage": 17
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 13,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 13,
+          "percentage": 10
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 3,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Égypte",
+      "clientCount": 120,
+      "avgSpendPerCover": 115.12,
+      "avgRating": 4.25,
+      "clientsWithRating": 4,
+      "ratingPercentage": 3.33,
+      "totalVisits": 67,
+      "vipCount": 3,
+      "vipPercentage": 2.5,
+      "detectedFromPhone": 120,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 115,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 66,
+          "percentage": 55
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 36,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 26,
+          "percentage": 22
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 7,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 7,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 5,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 4,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "République tchèque",
+      "clientCount": 113,
+      "avgSpendPerCover": 117,
+      "avgRating": 4.25,
+      "clientsWithRating": 4,
+      "ratingPercentage": 3.54,
+      "totalVisits": 71,
+      "vipCount": 2,
+      "vipPercentage": 1.77,
+      "detectedFromPhone": 113,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 108,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 71,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 34,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 21,
+          "percentage": 19
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 11,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 11,
+          "percentage": 10
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "VIP client type:Influenceur Lifestyle - Hemblem",
+          "count": 1,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Bulgarie",
+      "clientCount": 108,
+      "avgSpendPerCover": 116.33,
+      "avgRating": 5,
+      "clientsWithRating": 8,
+      "ratingPercentage": 7.41,
+      "totalVisits": 71,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 108,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 108,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 70,
+          "percentage": 65
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 27,
+          "percentage": 25
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 18,
+          "percentage": 17
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 10,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 10,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 4,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 4,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 3,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Maroc",
+      "clientCount": 104,
+      "avgSpendPerCover": 99.38,
+      "avgRating": 3.63,
+      "clientsWithRating": 8,
+      "ratingPercentage": 7.69,
+      "totalVisits": 61,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 104,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 102,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 60,
+          "percentage": 58
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 28,
+          "percentage": 27
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 8,
+          "percentage": 8
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 6,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 6,
+          "percentage": 6
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 4,
+          "percentage": 4
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Chili",
+      "clientCount": 103,
+      "avgSpendPerCover": 135.48,
+      "avgRating": 4.57,
+      "clientsWithRating": 7,
+      "ratingPercentage": 6.8,
+      "totalVisits": 68,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 103,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 103,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 66,
+          "percentage": 64
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 35,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 15,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 11,
+          "percentage": 11
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 11,
+          "percentage": 11
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Lactose Intolerant",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Afrique du Sud",
+      "clientCount": 103,
+      "avgSpendPerCover": 129.2,
+      "avgRating": 4.67,
+      "clientsWithRating": 9,
+      "ratingPercentage": 8.74,
+      "totalVisits": 65,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 103,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 102,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 64,
+          "percentage": 62
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 30,
+          "percentage": 29
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 23,
+          "percentage": 22
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 8,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 8,
+          "percentage": 8
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 3,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Malaisie",
+      "clientCount": 91,
+      "avgSpendPerCover": 116.37,
+      "avgRating": 4.25,
+      "clientsWithRating": 4,
+      "ratingPercentage": 4.4,
+      "totalVisits": 57,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 91,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 91,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 57,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 28,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 11,
+          "percentage": 12
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 9,
+          "percentage": 10
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 9,
+          "percentage": 10
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 5,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 5,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "First Timer:First Timer",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Albanie",
+      "clientCount": 90,
+      "avgSpendPerCover": 99.04,
+      "avgRating": 4,
+      "clientsWithRating": 9,
+      "ratingPercentage": 10,
+      "totalVisits": 58,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 90,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 89,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 56,
+          "percentage": 62
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 31,
+          "percentage": 34
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 13,
+          "percentage": 14
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 6,
+          "percentage": 7
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 6,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 6,
+          "percentage": 7
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 4,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Chypre",
+      "clientCount": 87,
+      "avgSpendPerCover": 123.91,
+      "avgRating": 5,
+      "clientsWithRating": 5,
+      "ratingPercentage": 5.75,
+      "totalVisits": 55,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 87,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 86,
+          "percentage": 99
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 55,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 27,
+          "percentage": 31
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 18,
+          "percentage": 21
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 6,
+          "percentage": 7
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 5,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 5,
+          "percentage": 6
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 4,
+          "percentage": 5
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 2,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Serbie",
+      "clientCount": 74,
+      "avgSpendPerCover": 94.24,
+      "avgRating": 5,
+      "clientsWithRating": 7,
+      "ratingPercentage": 9.46,
+      "totalVisits": 47,
+      "vipCount": 1,
+      "vipPercentage": 1.35,
+      "detectedFromPhone": 74,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 74,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 46,
+          "percentage": 62
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 22,
+          "percentage": 30
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 17,
+          "percentage": 23
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 4,
+          "percentage": 5
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 4,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 3
+        },
+        {
+          "tag": "Local Visits:Repeat Guest",
+          "count": 1,
+          "percentage": 1
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 1
+        }
+      ]
+    },
+    {
+      "country": "Finlande",
+      "clientCount": 66,
+      "avgSpendPerCover": 121.26,
+      "avgRating": 4.18,
+      "clientsWithRating": 11,
+      "ratingPercentage": 16.67,
+      "totalVisits": 50,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 66,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 60,
+          "percentage": 91
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 49,
+          "percentage": 74
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 21,
+          "percentage": 32
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 6,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 6,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 5,
+          "percentage": 8
+        },
+        {
+          "tag": "Dietary restrictions:Allergy",
+          "count": 3,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Peanuts",
+          "count": 3,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 5
+        },
+        {
+          "tag": "Birthday:Celebrated Birthday",
+          "count": 2,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Croatie",
+      "clientCount": 60,
+      "avgSpendPerCover": 98.51,
+      "avgRating": 5,
+      "clientsWithRating": 4,
+      "ratingPercentage": 6.67,
+      "totalVisits": 41,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 60,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 55,
+          "percentage": 92
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 39,
+          "percentage": 65
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 16,
+          "percentage": 27
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 14,
+          "percentage": 23
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 8,
+          "percentage": 13
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 8,
+          "percentage": 13
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 3
+        },
+        {
+          "tag": "Local Visits:Repeat Guest",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Visits - Marketing Segmentation:Visits = 2",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Lettonie",
+      "clientCount": 58,
+      "avgSpendPerCover": 128.5,
+      "avgRating": 4.8,
+      "clientsWithRating": 5,
+      "ratingPercentage": 8.62,
+      "totalVisits": 38,
+      "vipCount": 1,
+      "vipPercentage": 1.72,
+      "detectedFromPhone": 58,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 56,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 38,
+          "percentage": 66
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 18,
+          "percentage": 31
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 7,
+          "percentage": 12
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 7,
+          "percentage": 12
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 5,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3,
+          "percentage": 5
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 2,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 2,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Lactose Intolerant",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Nouvelle-Zélande",
+      "clientCount": 55,
+      "avgSpendPerCover": 132,
+      "avgRating": 5,
+      "clientsWithRating": 1,
+      "ratingPercentage": 1.82,
+      "totalVisits": 33,
+      "vipCount": 2,
+      "vipPercentage": 3.64,
+      "detectedFromPhone": 55,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 53,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 33,
+          "percentage": 60
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 18,
+          "percentage": 33
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 9,
+          "percentage": 16
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "VIP client type:VIP GOLD",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Profession:Film",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Seating Preference:Outdoors",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Client Type:Walk in",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Vietnam",
+      "clientCount": 54,
+      "avgSpendPerCover": 134.91,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 3.7,
+      "totalVisits": 35,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 54,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 54,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 35,
+          "percentage": 65
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 17,
+          "percentage": 31
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 15,
+          "percentage": 28
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 5,
+          "percentage": 9
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 5,
+          "percentage": 9
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 3,
+          "percentage": 6
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Shrimp",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Hongrie",
+      "clientCount": 53,
+      "avgSpendPerCover": 120.03,
+      "avgRating": 4.86,
+      "clientsWithRating": 7,
+      "ratingPercentage": 13.21,
+      "totalVisits": 37,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 53,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 53,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 37,
+          "percentage": 70
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 18,
+          "percentage": 34
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 6,
+          "percentage": 11
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 6,
+          "percentage": 11
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 5,
+          "percentage": 9
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 6
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "Dietary restrictions:Fish",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Estonie",
+      "clientCount": 48,
+      "avgSpendPerCover": 112.08,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 4.17,
+      "totalVisits": 32,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 48,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 45,
+          "percentage": 94
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 30,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 21,
+          "percentage": 44
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3,
+          "percentage": 6
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 2,
+          "percentage": 4
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Cancellation Last 7 Days",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Dietary restrictions:Milk",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Lituanie",
+      "clientCount": 44,
+      "avgSpendPerCover": 121.5,
+      "avgRating": 4.25,
+      "clientsWithRating": 4,
+      "ratingPercentage": 9.09,
+      "totalVisits": 32,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 44,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 43,
+          "percentage": 98
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 31,
+          "percentage": 70
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 16,
+          "percentage": 36
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 7,
+          "percentage": 16
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 7,
+          "percentage": 16
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 4,
+          "percentage": 9
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Negative Feedback",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Malte",
+      "clientCount": 44,
+      "avgSpendPerCover": 97.23,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 4.55,
+      "totalVisits": 28,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 44,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 44,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 28,
+          "percentage": 64
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 10,
+          "percentage": 23
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 8,
+          "percentage": 18
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 3,
+          "percentage": 7
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 1,
+          "percentage": 2
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 2
+        }
+      ]
+    },
+    {
+      "country": "Slovaquie",
+      "clientCount": 39,
+      "avgSpendPerCover": 117.41,
+      "avgRating": 5,
+      "clientsWithRating": 3,
+      "ratingPercentage": 7.69,
+      "totalVisits": 28,
+      "vipCount": 1,
+      "vipPercentage": 2.56,
+      "detectedFromPhone": 39,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 39,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 28,
+          "percentage": 72
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 16,
+          "percentage": 41
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 6,
+          "percentage": 15
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 3,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 3,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Lupin",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Nightshade",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Tunisie",
+      "clientCount": 38,
+      "avgSpendPerCover": 82.89,
+      "avgRating": 5,
+      "clientsWithRating": 3,
+      "ratingPercentage": 7.89,
+      "totalVisits": 20,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 38,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 38,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 19,
+          "percentage": 50
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 7,
+          "percentage": 18
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 3,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 3,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3,
+          "percentage": 8
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Missed Visits:No Show",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "FRANCE",
+      "clientCount": 37,
+      "avgSpendPerCover": 89,
+      "avgRating": 5,
+      "clientsWithRating": 1,
+      "ratingPercentage": 2.7,
+      "totalVisits": 1,
+      "vipCount": 37,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 37,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 23,
+          "percentage": 62
+        },
+        {
+          "tag": "VIP Event:VIP Agence",
+          "count": 12,
+          "percentage": 32
+        },
+        {
+          "tag": "VIP Event:VIP Indiv",
+          "count": 2,
+          "percentage": 5
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Bahreïn",
+      "clientCount": 32,
+      "avgSpendPerCover": 82.44,
+      "avgRating": 5,
+      "clientsWithRating": 3,
+      "ratingPercentage": 9.38,
+      "totalVisits": 18,
+      "vipCount": 1,
+      "vipPercentage": 3.13,
+      "detectedFromPhone": 32,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 30,
+          "percentage": 94
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 17,
+          "percentage": 53
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 10,
+          "percentage": 31
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 9,
+          "percentage": 28
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 6
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 6
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Venezuela",
+      "clientCount": 32,
+      "avgSpendPerCover": 107.55,
+      "avgRating": 5,
+      "clientsWithRating": 3,
+      "ratingPercentage": 9.38,
+      "totalVisits": 24,
+      "vipCount": 1,
+      "vipPercentage": 3.13,
+      "detectedFromPhone": 32,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 32,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 23,
+          "percentage": 72
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 16,
+          "percentage": 50
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3,
+          "percentage": 9
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 2,
+          "percentage": 6
+        },
+        {
+          "tag": "VIP client type:VIP BRONZE",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Truffles",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Crustacean",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Allergy",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Dietary restrictions:Seafood",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Macédoine du Nord",
+      "clientCount": 31,
+      "avgSpendPerCover": 103.33,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 6.45,
+      "totalVisits": 21,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 31,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 30,
+          "percentage": 97
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 21,
+          "percentage": 68
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 10,
+          "percentage": 32
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 8,
+          "percentage": 26
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 5,
+          "percentage": 16
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 5,
+          "percentage": 16
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 10
+        },
+        {
+          "tag": "Dietary restrictions:Vegetarian",
+          "count": 2,
+          "percentage": 6
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Nigeria",
+      "clientCount": 29,
+      "avgSpendPerCover": 117.75,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 6.9,
+      "totalVisits": 22,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 29,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 29,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 22,
+          "percentage": 76
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 14,
+          "percentage": 48
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 7,
+          "percentage": 24
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 7
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 7
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 2,
+          "percentage": 7
+        },
+        {
+          "tag": "Birthday:Celebrated Birthday",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 1,
+          "percentage": 3
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 3
+        }
+      ]
+    },
+    {
+      "country": "Biélorussie",
+      "clientCount": 24,
+      "avgSpendPerCover": 118.08,
+      "avgRating": 3,
+      "clientsWithRating": 1,
+      "ratingPercentage": 4.17,
+      "totalVisits": 14,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 24,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 23,
+          "percentage": 96
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 14,
+          "percentage": 58
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 10,
+          "percentage": 42
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 6,
+          "percentage": 25
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 3,
+          "percentage": 13
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 8
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 8
+        },
+        {
+          "tag": "Group All Guests:Group Marketing Opt-Ins",
+          "count": 1,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Celebrated Birthday",
+          "count": 1,
+          "percentage": 4
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 1,
+          "percentage": 4
+        }
+      ]
+    },
+    {
+      "country": "Slovénie",
+      "clientCount": 23,
+      "avgSpendPerCover": 114.92,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 8.7,
+      "totalVisits": 15,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 23,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 21,
+          "percentage": 91
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 15,
+          "percentage": 65
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 8,
+          "percentage": 35
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 3,
+          "percentage": 13
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 3,
+          "percentage": 13
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 2,
+          "percentage": 9
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 4
+        }
+      ]
+    },
+    {
+      "country": "Oman",
+      "clientCount": 22,
+      "avgSpendPerCover": 84.71,
+      "avgRating": 1,
+      "clientsWithRating": 1,
+      "ratingPercentage": 4.55,
+      "totalVisits": 18,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 22,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 21,
+          "percentage": 95
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 18,
+          "percentage": 82
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 8,
+          "percentage": 36
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 6,
+          "percentage": 27
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 4,
+          "percentage": 18
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 4,
+          "percentage": 18
+        },
+        {
+          "tag": "Birthday:Celebrated Birthday",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Reservation Within the Past 7 Days",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 1,
+          "percentage": 5
+        }
+      ]
+    },
+    {
+      "country": "Algérie",
+      "clientCount": 22,
+      "avgSpendPerCover": 98.43,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 7,
+      "vipCount": 1,
+      "vipPercentage": 4.55,
+      "detectedFromPhone": 22,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 21,
+          "percentage": 95
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 7,
+          "percentage": 32
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 5,
+          "percentage": 23
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 3,
+          "percentage": 14
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 3,
+          "percentage": 14
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "VIP client type:VIP BRONZE",
+          "count": 1,
+          "percentage": 5
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 5
+        }
+      ]
+    },
+    {
+      "country": "Jordanie",
+      "clientCount": 16,
+      "avgSpendPerCover": 113.8,
+      "avgRating": 5,
+      "clientsWithRating": 2,
+      "ratingPercentage": 12.5,
+      "totalVisits": 10,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 16,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 16,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 10,
+          "percentage": 63
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 7,
+          "percentage": 44
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 4,
+          "percentage": 25
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 13
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 13
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 1,
+          "percentage": 6
+        }
+      ]
+    },
+    {
+      "country": "Monténégro",
+      "clientCount": 14,
+      "avgSpendPerCover": 98.2,
+      "avgRating": 5,
+      "clientsWithRating": 1,
+      "ratingPercentage": 7.14,
+      "totalVisits": 11,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 14,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 14,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 11,
+          "percentage": 79
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 5,
+          "percentage": 36
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 3,
+          "percentage": 21
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 14
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 14
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 2,
+          "percentage": 14
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 1,
+          "percentage": 7
+        }
+      ]
+    },
+    {
+      "country": "Bosnie-Herzégovine",
+      "clientCount": 13,
+      "avgSpendPerCover": 70.11,
+      "avgRating": 4.8,
+      "clientsWithRating": 5,
+      "ratingPercentage": 38.46,
+      "totalVisits": 9,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 13,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 13,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 9,
+          "percentage": 69
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 5,
+          "percentage": 38
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 3,
+          "percentage": 23
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 2,
+          "percentage": 15
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 2,
+          "percentage": 15
+        },
+        {
+          "tag": "Reviewer:Positive Feedback",
+          "count": 1,
+          "percentage": 8
+        }
+      ]
+    },
+    {
+      "country": "Pakistan",
+      "clientCount": 8,
+      "avgSpendPerCover": 187.75,
+      "avgRating": 4,
+      "clientsWithRating": 1,
+      "ratingPercentage": 12.5,
+      "totalVisits": 4,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 8,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 8,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 4,
+          "percentage": 50
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 3,
+          "percentage": 38
+        },
+        {
+          "tag": "Dietary restrictions:Pork",
+          "count": 2,
+          "percentage": 25
+        },
+        {
+          "tag": "Dietary restrictions:Walnuts",
+          "count": 1,
+          "percentage": 13
+        },
+        {
+          "tag": "Dietary restrictions:Vegetarian",
+          "count": 1,
+          "percentage": 13
+        },
+        {
+          "tag": "Dietary restrictions:Alcohol-free",
+          "count": 1,
+          "percentage": 13
+        }
+      ]
+    },
+    {
+      "country": "Andorre",
+      "clientCount": 7,
+      "avgSpendPerCover": 132,
+      "avgRating": 2,
+      "clientsWithRating": 1,
+      "ratingPercentage": 14.29,
+      "totalVisits": 5,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 7,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 6,
+          "percentage": 86
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 5,
+          "percentage": 71
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 4,
+          "percentage": 57
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 1,
+          "percentage": 14
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 14
+        },
+        {
+          "tag": "Birthday:Birthday",
+          "count": 1,
+          "percentage": 14
+        }
+      ]
+    },
+    {
+      "country": "Kenya",
+      "clientCount": 6,
+      "avgSpendPerCover": 95.75,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 5,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 6,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 6,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 5,
+          "percentage": 83
+        },
+        {
+          "tag": "Custom Global:History first visit : Il y a un an (mars)",
+          "count": 1,
+          "percentage": 17
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 17
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1,
+          "percentage": 17
+        },
+        {
+          "tag": "Custom Local:Birthday February",
+          "count": 1,
+          "percentage": 17
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 1,
+          "percentage": 17
+        }
+      ]
+    },
+    {
+      "country": "Macao",
+      "clientCount": 5,
+      "avgSpendPerCover": 104.25,
+      "avgRating": 4,
+      "clientsWithRating": 1,
+      "ratingPercentage": 20,
+      "totalVisits": 6,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 5,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 5,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 4,
+          "percentage": 80
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 2,
+          "percentage": 40
+        },
+        {
+          "tag": "Group Spend:Group Spender",
+          "count": 1,
+          "percentage": 20
+        },
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1,
+          "percentage": 20
+        }
+      ]
+    },
+    {
+      "country": "Gibraltar",
+      "clientCount": 3,
+      "avgSpendPerCover": 429,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 1,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 3,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 3,
+          "percentage": 100
+        },
+        {
+          "tag": "First Timer:First Timer Completed",
+          "count": 1,
+          "percentage": 33
+        },
+        {
+          "tag": "Group First Timer:Group First Timer Completed",
+          "count": 1,
+          "percentage": 33
+        },
+        {
+          "tag": "Custom Local:Google Reservation",
+          "count": 1,
+          "percentage": 33
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1,
+          "percentage": 33
+        },
+        {
+          "tag": "Missed Visits:Cancellation",
+          "count": 1,
+          "percentage": 33
+        }
+      ]
+    },
+    {
+      "country": "THE NETHERLANDS",
+      "clientCount": 2,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 2,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 2,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 2,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Monaco",
+      "clientCount": 2,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 2,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 50
+        }
+      ]
+    },
+    {
+      "country": "CAMEROUN",
+      "clientCount": 2,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 2,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 2,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 2,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "clientCount": 1,
+      "avgSpendPerCover": 50,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 1,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Re-engagement:It's Been A While",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "Custom Local Marketing Segmentation:Visits 1+",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "france",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "ROYAUME-UNI",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Agence",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Spain",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Coporate",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Austria",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Agence",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "États-Unis",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 1,
+      "vipPercentage": 100,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "VIP Event:VIP Agence",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "country": "Paris",
+      "clientCount": 1,
+      "avgSpendPerCover": 0,
+      "avgRating": null,
+      "clientsWithRating": 0,
+      "ratingPercentage": 0,
+      "totalVisits": 0,
+      "vipCount": 0,
+      "vipPercentage": 0,
+      "detectedFromPhone": 0,
+      "topTags": [
+        {
+          "tag": "Group All Guests:Group All Guests",
+          "count": 1,
+          "percentage": 100
+        },
+        {
+          "tag": "Marketing:OPM 01/25",
+          "count": 1,
+          "percentage": 100
+        }
+      ]
+    }
+  ]
+}
